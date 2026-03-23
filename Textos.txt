@@ -1,0 +1,74 @@
+=========================================================================================
+
+index
+
+texto:
+
+<h1>Learn How to Make a Website</h1>
+<p>Learn the essentials of web development technologies and build your own website.<p/>
+
+<h2>Welcome to Tutorial Republic</h2>
+<p>At tutorialrepublic.com you can learn the essentials of web development technologies from the basic to advanced topics, along with real life practice examples and useful references, so that you can create your own website or build career in web development. Here you will find:</p>
+
+<h2>Step by Step Tutorial</h2>
+<p>The tutorial section encloses an extensive collection of tutorials and examples that you can try and test yourself using online HTML editor. You will also find large numbers of demonstrations, tips and techniques covering everything you need to create web pages.</p>
+
+<p>If you're a beginner, start learning from here</p>
+
+<p>Step by Step Tutorial</p>
+
+<h2>Useful References</h2>
+<p>The references section outlines all the standard HTML tags and CSS properties along with other useful references such as color names and values, symbols and character entities, web safe fonts, language codes, HTTP messages and much more.</p>
+
+<h2>Interactive Tools</h2>
+<p>Practice while learning is the best way to learn. At Tutorial Republic you will find a number of interactive tools like HTML Editor, SQL Playground, Color Picker, Bootstrap Button Generator and many other tools that you can play with to extend your learning.</p>
+
+
+=========================================================================================
+
+html5:
+
+texto 1:
+
+This HTML tutorial series covers all the fundamentals of HTML, including the ideas of elements and attributes, ways of formatting the text using HTML tags, methods of adding the style information to the document, techniques of inserting images and tables, processes of creating lists and forms, as well as methods of including other HTML documents inside the current document, and so on.
+Once you're familiar with the basics, you'll move on to next level that explains the concept of doctype, methods for creating web page layouts, the importance of adding meta information to web pages, ways of adding scripts, techniques for showing special characters, the anatomy of a URL, and more.
+
+texto 2:
+
+Finally, you'll explore some advanced features introduced in HTML5 such as new input types, drawing graphics on the webpage, including audios and videos in the document, storing data on client-side using web storage, caching files, performing background work with web worker, as well as getting user's geographical coordinates, creating drag and drop application, and so on.
+Every chapter in this tutorial contains lots of real-world examples that you can try and test using an online editor. These examples will help you to better understand the concept or topic. It also contains smart workarounds as well as useful tips and important notes.
+
+=========================================================================================
+
+CSS3:
+
+
+texto 1:
+
+CSS stands for Cascading Style Sheets. CSS is a standard style sheet language used for describing the presentation (i.e. the layout and formatting) of the web pages.
+Prior to CSS, nearly all of the presentational attributes of HTML documents were contained within the HTML markup (specifically inside the HTML tags); all the font colors, background styles, element alignments, borders and sizes had to be explicitly described within the HTML.
+As a result, development of the large websites became a long and expensive process, since the style information were repeatedly added to every single page of the website.
+
+
+texto 2:
+
+To solve this problem CSS was introduced in 1996 by the World Wide Web Consortium (W3C), which also maintains its standard. CSS was designed to enable the separation of presentation and content. Now web designers can move the formatting information of the web pages to a separate style sheet which results in considerably simpler HTML markup, and better maintainability.
+Our CSS tutorial will help you to learn the fundamentals of the latest CSS3 language, from the basic to advanced topics step-by-step. If you're a beginner, start with the basic section and gradually move forward by learning a little bit every day.
+
+
+=========================================================================================
+
+JavaScript
+
+texto 1:
+
+JavaScript is the most popular and widely used client-side scripting language. Client-side scripting refers to scripts that run within your web browser. JavaScript is designed to add interactivity and dynamic effects to the web pages by manipulating the content returned from a web server.
+JavaScript was originally developed as LiveScript by Netscape in the mid 1990s. It was later renamed to JavaScript in 1995, and became an ECMA standard in 1997. Now JavaScript is the standard client-side scripting language for web-based applications, and it is supported by virtually all web browsers available today, such as Google Chrome, Mozilla Firefox, Apple Safari, etc.
+
+
+texto 2:
+
+JavaScript is an object-oriented language, and it also has some similarities in syntax to Java programming language. But, JavaScript is not related to Java in any way.
+JavaScript is officially maintained by ECMA (European Computer Manufacturers Association) as ECMAScript. ECMAScript 6 (or ES6) is the latest major version of the ECMAScript standard.
+Our JavaScript tutorial will help you to learn the fundamentals of JavaScript scripting language, from the basic to advanced topics step-by-step. If you're a beginner, start with the basics and gradually move forward by learning a little bit every day.
+

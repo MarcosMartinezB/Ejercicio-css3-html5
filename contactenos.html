@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/css/estilos.css">
+    <title>Contactenos</title>
+    
+</head>
+<body>
+    <header>
+        <img src ="Imagenes/logo.jpg" alt="Logo no encontrado">
+    </header>
+    <nav>
+        <ul>
+            <li><a href="/index.html">Home</a></li>
+            <li><a href="/html5.html">HTML5</a></li>
+            <li><a href="/css3.html">CSS3</a></li>
+            <li><a href="/js.html">Javascript</a></li>
+            <li><a href="/contactenos.html">Contactenos</a></li>
+        </ul>
+    </nav>
+    <main>
+<article>
+<p>
+    <h1>CONTACTENOS</h1>
+    <form action="" method="post">></form>
+       <input type="text" class="controles" id="txtnom" placeholder="Digite su nombre" maxlength="50" required>
+       <br/>
+       <input type="number" class="controles" id="txtedad" placeholder="Digite su edad" max="150" min="1" required>
+        <br/>
+        <fieldset class="campoRadio">
+            <legend>Sexo</legend>
+            <input type="radio" id="op1" name="opsex" value="1" checked
+                <label for="op1">Masculino</label>
+            <input type="radio" id="op2" name="opsex" value="2">
+                <label for="op2">Femenino</label>
+
+
+        </fieldset>
+        <br/>
+        <select class="controles" id="cbotip">
+            <option value="1">Seleccione una opcion</option>
+            <option value="2">Reclamo</option>
+            <option value="3">Sugerencia</option>
+            <option value="4">Felicitacion</option>
+            <option value="5">Otra</option>
+        </select>
+        <textarea class="controles" id="txtcom" placeholder="Ingrese un Comentario"></textarea>
+        <br/>
+        <center>
+            <input class="button" type="submit" value="Enviar">
+            <input class="button" type="reset" value="Restablecer">
+        </center>
+
+</p>
+</article>
+    </main>
+</body>
+<footer>
+    <strong>Asignatura: Programación Front End</strong>
+</footer>
+</html>
